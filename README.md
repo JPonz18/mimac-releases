@@ -1,7 +1,7 @@
 # Mimac Connect — releases
 
 Signed and notarized builds of **Mimac Connect**, the free Mac host for
-[Mimac](https://mimac.ai), the iPad Pro remote desktop for Mac.
+[Mimac](https://mimac.ai), the iPhone and iPad remote desktop for Mac.
 
 - Download the latest installer from the Releases page.
 - Requirements: a Mac with Apple silicon running macOS 15 or later.
